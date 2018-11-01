@@ -8,7 +8,7 @@ Roles:
   Product owner: όλοι
   Scrum Master:
   Development team: όλοι
-  UX/UI Designer:kostmol
+  UX/UI Designer: 
   Project manager:
   Evaluator:
 
