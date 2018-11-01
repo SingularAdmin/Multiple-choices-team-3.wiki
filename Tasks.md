@@ -5,4 +5,18 @@
    - Log in using Facebook
 3. Create Question
    - Set Tags
-   -Set Di
+   - Set Difficulty
+   - Set Options/Answers
+   - Import Questions
+4. Second Language (English)
+5. Chat -> live?
+6. Create Exam
+   - From preexisting MC
+   - From new MC
+7. Take Exams
+   - Auto-generated
+   - User-generated
+8. Set Reputation (for making exams) factor for 7a
+9. Set Score (for solving exams)
+10. Print Exams
+
