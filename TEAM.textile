@@ -1,4 +1,4 @@
-#### MEMBERS 
+MEMBERS 
 1. Λαμπρακόπουλος Δημήτρης 
 2. Μολοχίδης Κωνσταντίνος
 3. Τσαχλάρης Αριστείδης
@@ -6,7 +6,7 @@
 
 Agile framework: **SCRUM**
 
-#### ROLES:
+ROLES:
 *  Product owner: όλοι
 *  Scrum Master:
 *  Development team: όλοι
