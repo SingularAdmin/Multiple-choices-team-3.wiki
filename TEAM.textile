@@ -5,13 +5,14 @@ MEMBERS
 4. Λαμπρακόπουλος Δημήτρης
 
 Agile framework: **SCRUM**
-Roles:
-  Product owner: όλοι
-  Scrum Master:
-  Development team: όλοι
-  UX/UI Designer: 
-  Project manager:
-  Evaluator:
+
+ROLES:
+*  Product owner: όλοι
+*  Scrum Master:
+*  Development team: όλοι
+*  UX/UI Designer: 
+*  Project manager:
+*  Evaluator:
 
 
 
