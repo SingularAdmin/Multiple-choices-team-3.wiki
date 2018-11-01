@@ -4,7 +4,7 @@ MEMBERS
 3. Τσαχλάρης Αριστείδης
 4. Λαμπρακόπουλος Δημήτρης
 
-Agile framework: SCRUM
+Agile framework: **SCRUM**
 Roles:
   Product owner: όλοι
   Scrum Master:
