@@ -10,7 +10,7 @@ ROLES:
 *  Product owner: όλοι
 *  Scrum Master:
 *  Development team: όλοι
-*  UX/UI Designer: Μπαλτζής Αντώνιος
+*  UX/UI Designer: Μπαλτζής Αντώνιος, kmolochi
 *  Project manager:
 *  Evaluator:
 
