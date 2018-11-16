@@ -14,7 +14,7 @@ ROLES:
 
 *  UX/UI Designer: Μπαλτζής Αντώνιος
 *  Project manager: Λαμπρακόπουλος Δημήτρης
-*  Evaluator: Rotatimg
+*  Evaluator: Rotating
 *  Database Administrator: Τσαχλάρης Αριστείδης 
 
 
