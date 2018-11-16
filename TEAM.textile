@@ -8,11 +8,14 @@ Agile framework: **SCRUM**
 
 ROLES:
 *  Product owner: όλοι
-*  Scrum Master:
+*  Scrum Master: Mολοχίδης Κωνσταντίνος
 *  Development team: όλοι
-*  UX/UI Designer: Μπαλτζής Αντώνιος, ΜολοχίδηςΚωνσταντίνος
-*  Project manager:
-*  Evaluator:
+
+
+*  UX/UI Designer: Μπαλτζής Αντώνιος
+*  Project manager: Λαμπρακόπουλος Δημήτρης
+*  Evaluator: Rotatimg
+*  Database Administrator: Τσαχλάρης Αριστείδης 
 
 
 
