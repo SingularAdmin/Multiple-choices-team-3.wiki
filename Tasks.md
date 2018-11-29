@@ -20,3 +20,4 @@
 9. Set Score (for solving exams)
 10. Print Exams
 
+https://en.wikipedia.org/wiki/List_of_Dewey_Decimal_classes#Class_700_%E2%80%93_Arts_&_recreation
