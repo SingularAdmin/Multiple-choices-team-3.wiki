@@ -2,4 +2,4 @@
 
 
 ΚΩΝΣΤΑΝΤΊΝΟΣ ΜΟΛΟΧΊΔΗΣ:
-https://docs.google.com/document/d/13f0yhg9bQcXMtb-R_HCO46PZx6RiZhsf7WcpfmbrAts/edit?usp=drivesdk
+https://docs.google.com/document/d/13f0yhg9bQcXMtb-R_HCO46PZx6RiZhsf7WcpfmbrAts/edit?usp=sharing
